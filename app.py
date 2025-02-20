@@ -3,3 +3,6 @@ print(a)
 
 b=20
 print(b)
+
+C=30
+print(C)
