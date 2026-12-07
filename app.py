@@ -12,3 +12,6 @@ print(d)
 
 e=50
 print(e)
+
+f=60
+print(f)
