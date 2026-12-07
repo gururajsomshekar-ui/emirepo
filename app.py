@@ -6,3 +6,6 @@ print(b)
 
 C=30
 print(C)
+
+d=40
+print(
