@@ -8,4 +8,7 @@ C=30
 print(C)
 
 d=40
-print(
+print(d)
+
+e=50
+print(e)
